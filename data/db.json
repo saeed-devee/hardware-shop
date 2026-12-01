@@ -1,0 +1,78 @@
+{
+  "$schema": "../node_modules/json-server/schema.json",
+
+  "product": [
+    {
+      "id": "1",
+      "title": "هدفون بی سیم",
+      "category": "headphones",
+      "productImage": "../src/assets/images/special-products-img/black-electronics-product-1-1.jpg",
+      "price": 2000000,
+      "isDiscounted": true
+    },
+    {
+      "id": "2",
+      "title": "کیبورد گیمینگ RGB",
+      "category": "headphones",
+      "productImage": "../src/assets/images/special-products-img/black-electronics-product-2.jpg",
+      "price": 1100000,
+      "isDiscounted": false
+    },
+    {
+      "id": "3",
+      "title": "هدفون با سیم",
+      "category": "headphones",
+      "productImage": "../src/assets/images/special-products-img/black-electronics-product-3.jpg",
+      "price": 3000000,
+      "isDiscounted": false
+    },
+    {
+      "id": "4",
+      "title": "ماوس لاجیتک",
+      "category": "headphones",
+      "productImage": "../src/assets/images/special-products-img/black-electronics-product-4.jpg",
+      "price": 2400000,
+      "isDiscounted": false
+    },
+    {
+      "id": "5",
+      "title": "کیبورد گیمینگ ریزر",
+      "category": "headphones",
+      "productImage": "../src/assets/images/special-products-img/black-electronics-product-5.jpg",
+      "price": 4000000,
+      "isDiscounted": false
+    },
+    {
+      "id": "6",
+      "title": "ماوس گیمینگ Cougar",
+      "category": "headphones",
+      "productImage": "../src/assets/images/special-products-img/black-electronics-product-6.jpg",
+      "price": 700000,
+      "isDiscounted": false
+    },
+    {
+      "id": "7",
+      "title": "هدفون گیمینگ ریزر",
+      "category": "headphones",
+      "productImage": "../src/assets/images/special-products-img/black-electronics-product-7.jpg",
+      "price": 8000000,
+      "isDiscounted": true
+    },
+    {
+      "id": "8",
+      "title": "ماوس پد",
+      "category": "headphones",
+      "productImage": "../src/assets/images/special-products-img/black-electronics-product-8-300x296.jpg",
+      "price": 200000,
+      "isDiscounted": true
+    },
+    {
+      "id": "9",
+      "title": "ماوس پد",
+      "category": "headphones",
+      "productImage": "../src/assets/images/special-products-img/black-electronics-product-8-300x296.jpg",
+      "price": 210000,
+      "isDiscounted": true
+    }
+  ]
+}
