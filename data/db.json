@@ -74,5 +74,48 @@
       "price": 210000,
       "isDiscounted": true
     }
+  ],
+
+  "plans": [
+    {
+      "id": "gaming-basic-1",
+      "title": "پلن اقتصادی",
+      "price": 4000000,
+      "billingPeriod": "ماهانه",
+      "cpu": "i3 یا Ryzen 3",
+      "ram": "8GB RAM",
+      "gpu": "GTX 1650 Super",
+      "ssd": "125GB SSD"
+    },
+    {
+      "id": "gaming-basic-2",
+      "title": "پلن اقتصادی",
+      "price": 4000000,
+      "billingPeriod": "ماهانه",
+      "cpu": "i3 یا Ryzen 3",
+      "ram": "8GB RAM",
+      "gpu": "GTX 1650 Super",
+      "ssd": "125GB SSD"
+    },
+    {
+      "id": "gaming-basic-3",
+      "title": "پلن اقتصادی",
+      "price": 4000000,
+      "billingPeriod": "ماهانه",
+      "cpu": "i3 یا Ryzen 3",
+      "ram": "8GB RAM",
+      "gpu": "GTX 1650 Super",
+      "ssd": "125GB SSD"
+    },
+    {
+      "id": "gaming-basic-4",
+      "title": "پلن اقتصادی",
+      "price": 4000000,
+      "billingPeriod": "ماهانه",
+      "cpu": "i3 یا Ryzen 3",
+      "ram": "8GB RAM",
+      "gpu": "GTX 1650 Super",
+      "ssd": "125GB SSD"
+    }
   ]
 }
