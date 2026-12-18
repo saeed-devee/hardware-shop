@@ -79,7 +79,7 @@
   "plans": [
     {
       "id": "gaming-basic-1",
-      "title": "پلن اقتصادی",
+      "title": "پلن لایت",
       "price": 4000000,
       "billingPeriod": "ماهانه",
       "cpu": "i3 یا Ryzen 3",
@@ -89,8 +89,8 @@
     },
     {
       "id": "gaming-basic-2",
-      "title": "پلن اقتصادی",
-      "price": 4000000,
+      "title": "پلن متوسط",
+      "price": 10000000,
       "billingPeriod": "ماهانه",
       "cpu": "i3 یا Ryzen 3",
       "ram": "8GB RAM",
@@ -99,8 +99,8 @@
     },
     {
       "id": "gaming-basic-3",
-      "title": "پلن اقتصادی",
-      "price": 4000000,
+      "title": "پلن پریمیوم",
+      "price": 3000000,
       "billingPeriod": "ماهانه",
       "cpu": "i3 یا Ryzen 3",
       "ram": "8GB RAM",
@@ -109,8 +109,8 @@
     },
     {
       "id": "gaming-basic-4",
-      "title": "پلن اقتصادی",
-      "price": 4000000,
+      "title": "پلن حرفه ای",
+      "price": 90000000,
       "billingPeriod": "ماهانه",
       "cpu": "i3 یا Ryzen 3",
       "ram": "8GB RAM",
