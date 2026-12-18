@@ -1,6 +1,7 @@
 import useProducts from "../../../hooks/queries/useProducts";
 import ProductCard from "./ProductCard";
 import ProductsCardSkeleton from "../../ui/ProductsCardSkeleton/ProductsCardSkeleton";
+import { Link } from "react-router";
 
 const ProductsCard = () => {
   const { data, isPending, isError } = useProducts();
@@ -15,7 +16,9 @@ const ProductsCard = () => {
   return (
     <main className="grid grid-cols-3 gap-6 container mx-auto pb-10">
       {data.map((product) => (
-       <ProductCard key={product.id} product={product} />
+        <Link to={`/products/${product.id}`}>
+          <ProductCard key={product.id} product={product} />
+        </Link>
       ))}
     </main>
   );
